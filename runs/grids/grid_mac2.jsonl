@@ -1,0 +1,2 @@
+{"tag": "g_d32_L2_w8", "args": {"d": 32, "layers": 2, "heads": 2, "attn_window": 8, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d48_L2_w8", "args": {"d": 48, "layers": 2, "heads": 3, "attn_window": 8, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}

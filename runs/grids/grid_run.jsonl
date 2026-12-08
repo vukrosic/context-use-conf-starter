@@ -1,0 +1,6 @@
+{"tag": "g_d32_L2", "args": {"d": 32, "layers": 2, "heads": 2, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d64_L2", "args": {"d": 64, "layers": 2, "heads": 4, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d96_L2", "args": {"d": 96, "layers": 2, "heads": 6, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d64_L1", "args": {"d": 64, "layers": 1, "heads": 4, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d64_L2_w8", "args": {"d": 64, "layers": 2, "heads": 4, "attn_window": 8, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
+{"tag": "g_d64_L2_w32", "args": {"d": 64, "layers": 2, "heads": 4, "attn_window": 32, "data": "fineweb_v1024", "seq": 128, "batch": 16, "steps": 200, "sched": "const", "lr": 0.02, "eval_tokens": 16384, "probe_at": "200", "probe_stretches": 4}}
